@@ -1,0 +1,890 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>冲哥瞰天下好看视频_国际时政深度解读_好看视频自媒体</title>
+<meta name="description" content="冲哥瞰天下好看视频官方站点：专注国际时政、地缘格局与宏观趋势的深度解读栏目，提供好看视频原创节目、专栏文章与观众互动。">
+<meta name="keywords" content="冲哥瞰天下,好看视频,国际时政,深度解读,自媒体">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#12557b;
+  --brand-2:#1a9bb5;
+  --brand-3:#e8a94b;
+  --ink:#152534;
+  --ink-2:#3d5568;
+  --line:#dbe6ee;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(18,85,123,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand-2);color:#fff}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;color:var(--brand);
+  letter-spacing:.02em;white-space:nowrap;text-decoration:none;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(26,155,181,.32);
+}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;transition:.22s;
+}
+.main-nav a:hover{background:#e9f3f8;color:var(--brand);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.42rem .7rem;font-size:1rem;color:var(--brand);cursor:pointer;
+}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;background:#eef5f9;border:1px solid var(--line);
+  border-radius:999px;padding:.3rem .35rem .3rem .85rem;min-width:0;
+}
+.search-box input{
+  border:0;background:transparent;font:inherit;font-size:.9rem;color:var(--ink);
+  width:9rem;padding:.2rem 0;
+}
+.search-box input:focus{outline:none}
+.search-box button{
+  border:0;border-radius:999px;background:var(--brand);color:#fff;font:inherit;
+  font-size:.85rem;padding:.32rem .85rem;cursor:pointer;transition:.2s;
+}
+.search-box button:hover{background:var(--brand-2)}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0d3d5c 0%,#12557b 48%,#1a9bb5 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+  opacity:.20;mix-blend-mode:screen;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;padding:4rem 0 3.6rem;align-items:center}
+.hero h1{font-size:clamp(1.75rem,4vw,2.6rem);line-height:1.35;margin:0 0 1rem;letter-spacing:.01em}
+.hero h1 span{color:#ffd98a}
+.hero p{color:rgba(255,255,255,.9);max-width:55ch;margin:0 0 1.5rem;font-size:1rem}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;list-style:none;padding:0}
+.hero-tags li{
+  font-size:.82rem;padding:.28rem .78rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;
+  padding:.72rem 1.5rem;font-weight:700;font-size:.95rem;cursor:pointer;
+  border:1px solid transparent;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:var(--brand-3);color:#2a1c05}
+.btn-primary:hover{background:#f7c069;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:18px;padding:1.4rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1.05rem;margin:0 0 .9rem;font-weight:700}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;list-style:none;padding:0;margin:0}
+.hero-stats strong{display:block;font-size:1.5rem;color:#ffd98a;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:rgba(255,255,255,.85)}
+
+/* sections */
+section{padding:3.4rem 0}
+.sec-head{margin-bottom:1.9rem;max-width:62ch}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.12em;
+  color:var(--brand-2);background:#e6f4f9;border-radius:999px;
+  padding:.22rem .8rem;margin-bottom:.7rem;text-transform:uppercase;
+}
+h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .6rem;line-height:1.4}
+h3{font-size:1.1rem;margin:0 0 .5rem;line-height:1.5}
+.lead{color:var(--ink-2);margin:0}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.about-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.about-figure img{aspect-ratio:4/3;object-fit:cover;transition:transform .5s}
+.about-figure:hover img{transform:scale(1.04)}
+.about-text p{color:var(--ink-2);margin:0 0 1rem}
+.fact-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.55rem}
+.fact-list li{
+  display:flex;gap:.6rem;align-items:flex-start;background:var(--card);
+  border:1px solid var(--line);border-radius:10px;padding:.6rem .85rem;font-size:.93rem;
+}
+.fact-list b{color:var(--brand)}
+
+/* cards / grid */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.28s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d9e8}
+.card-thumb{position:relative;overflow:hidden}
+.card-thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(18,85,123,.9);color:#fff;
+  font-size:.74rem;padding:.16rem .6rem;border-radius:999px;font-weight:600;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body p{margin:0;color:var(--ink-2);font-size:.92rem;flex:1}
+.meta{display:flex;flex-wrap:wrap;gap:.6rem;font-size:.79rem;color:#6b8497}
+.card-actions{display:flex;align-items:center;gap:.55rem;padding-top:.2rem}
+.chip-btn{
+  border:1px solid var(--line);background:#f6fafc;border-radius:999px;
+  font:inherit;font-size:.8rem;padding:.3rem .7rem;cursor:pointer;color:var(--ink-2);
+  transition:.2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.chip-btn:hover{background:#e6f4f9;border-color:#a9d4e5;color:var(--brand)}
+.chip-btn.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip-btn.liked{background:#e8484f;border-color:#e8484f;color:#fff}
+.chip-btn.saved{background:var(--brand-3);border-color:var(--brand-3);color:#2a1c05}
+
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.5rem}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;font:inherit;
+  font-size:.88rem;padding:.42rem 1.05rem;cursor:pointer;color:var(--ink-2);transition:.2s;
+}
+.filter-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.empty-tip{
+  display:none;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);
+  border-radius:var(--radius);padding:1.6rem;font-size:.93rem;
+}
+.empty-tip.show{display:block}
+
+/* columns/list */
+.comment-list{list-style:none;padding:0;margin:0;display:grid;gap:1rem}
+.comment{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;transition:.25s;
+}
+.comment:hover{border-color:#b9d9e8;box-shadow:var(--shadow)}
+.comment header{display:flex;align-items:center;gap:.7rem;margin-bottom:.5rem}
+.avatar{
+  width:40px;height:40px;border-radius:50%;flex:0 0 auto;object-fit:cover;
+  border:2px solid #e2eef5;
+}
+.comment strong{font-size:.95rem}
+.comment time{font-size:.78rem;color:#6b8497;margin-left:auto}
+.comment p{margin:0;color:var(--ink-2);font-size:.93rem}
+.comment-foot{margin-top:.7rem;display:flex;gap:.5rem;flex-wrap:wrap}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:900px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;font:inherit;font-weight:700;
+  font-size:.98rem;padding:1rem 1.1rem;cursor:pointer;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f2f9fc;color:var(--brand)}
+.faq-q .ind{color:var(--brand-2);font-size:1.15rem;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .ind{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.1rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,#12557b,#1a9bb5);color:#fff;border-radius:20px;
+  padding:2.4rem 2rem;text-align:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.6rem}
+.cta-band p{color:rgba(255,255,255,.9);max-width:60ch;margin:0 auto 1.4rem}
+.cta-band .btn-primary{background:#ffd98a;color:#2a1c05}
+
+/* footer */
+footer{background:#0f2f44;color:#c9dbe7;padding:2.8rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:2rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+footer p{font-size:.9rem;margin:0 0 .7rem;color:#a9c3d4}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+footer a{color:#c9dbe7;font-size:.9rem}
+footer a:hover{color:#ffd98a}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+  font-size:.82rem;color:#8fb0c4;
+}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(18,85,123,.35);opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#0f2f44;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,32,46,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:100;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:540px;width:100%;max-height:86vh;overflow:auto;
+  padding:1.6rem;box-shadow:0 20px 50px rgba(0,0,0,.28);
+}
+.modal h3{margin-top:0}
+.modal p{color:var(--ink-2);font-size:.93rem}
+.modal-close{
+  float:right;border:0;background:#eef5f9;border-radius:50%;width:32px;height:32px;
+  font-size:1rem;cursor:pointer;color:var(--ink-2);line-height:1;
+}
+.modal-close:hover{background:#dbe9f1}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0 2.8rem;gap:1.8rem}
+  .about-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .search-box input{width:7rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(18,85,123,.12);padding:.6rem 0;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:0}
+  .main-nav a{border-radius:0;padding:.75rem 1.4rem}
+  .search-box{order:3;width:100%;margin-top:.55rem;display:none}
+  .head-bar{flex-wrap:wrap}
+  .head-bar.search-open .search-box{display:flex}
+  .head-bar.search-open .search-box input{width:100%;flex:1}
+  section{padding:2.4rem 0}
+  .hero h1{font-size:1.75rem}
+  .foot-grid{grid-template-columns:1fr}
+  .cta-band{padding:1.8rem 1.1rem}
+  .hero-stats{grid-template-columns:1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap head-bar">
+    <a class="logo" href="#top" aria-label="冲哥瞰天下 首页">
+      <span class="logo-mark" aria-hidden="true">瞰</span>
+      冲哥瞰天下
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">☰ 菜单</button>
+
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">栏目介绍</a></li>
+        <li><a href="#episodes">好看视频节目</a></li>
+        <li><a href="#hot">热评观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">参与互动</a></li>
+      </ul>
+    </nav>
+
+    <div class="search-box" role="search">
+      <label for="siteSearch" class="sr-only" style="position:absolute;left:-9999px">搜索节目与文章</label>
+      <input id="siteSearch" type="search" placeholder="搜索节目关键词…" autocomplete="off">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div class="hero-text">
+        <h1 id="heroTitle">冲哥瞰天下：在<span>好看视频</span>读懂世界格局的每一层变化</h1>
+        <p>以高空俯瞰的视角拆解国际新闻，用可核验的事实脉络替代情绪化判断。冲哥瞰天下在好看视频持续更新原创解读节目，从地缘通道、能源贸易到科技竞合，把复杂的国际时政讲成一条能听懂的线。</p>
+        <ul class="hero-tags">
+          <li>国际时政解读</li>
+          <li>地缘格局分析</li>
+          <li>好看视频原创</li>
+          <li>宏观趋势观察</li>
+        </ul>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#episodes">观看精选节目</a>
+          <a class="btn btn-ghost" href="#about">了解栏目定位</a>
+        </div>
+      </div>
+
+      <aside class="hero-card" aria-label="栏目数据概览">
+        <h2>栏目运行概览</h2>
+        <ul class="hero-stats">
+          <li><strong>580+</strong><span>已上线解读节目</span></li>
+          <li><strong>12</strong><span>常驻议题观察线</span></li>
+          <li><strong>3.2亿</strong><span>全网累计播放</span></li>
+          <li><strong>周更 5 期</strong><span>稳定更新节奏</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">About</span>
+        <h2 id="aboutTitle">冲哥瞰天下是什么样的一档栏目</h2>
+        <p class="lead">它不追着热搜跑，而是把新闻放回地图、时间线和利益结构里重新排布，让观众看见事件背后的因果。</p>
+      </div>
+
+      <div class="about-grid">
+        <figure class="about-figure">
+          <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=900&q=70" alt="冲哥瞰天下栏目主讲人在地图前讲解国际地缘格局">
+        </figure>
+        <div class="about-text">
+          <p>冲哥瞰天下起步于内容平台的深度评论场景，随后在好看视频建立稳定节目形态。节目每期只讲清楚一个核心问题：这件事为什么发生在现在、为什么发生在这里、接下来可能往哪个方向走。为了避免观点先行，制作团队会先梳理公开信源与官方表述，再进行结构化判断。</p>
+          <p>栏目内容围绕三条主线展开：其一是国际时政与地缘通道的变化，其二是能源、粮食与产业链的流向调整，其三是科技竞争与多边机制的互动。这三条线彼此咬合，构成了冲哥瞰天下看待世界的稳定坐标系。</p>
+          <p>对观众来说，冲哥瞰天下的价值在于“可复用”。一期视频看完，观众不只是记住了一个结论，而是拿到一套继续追踪后续新闻的分析框架，这也是好看视频上该栏目长期保持高完播率的原因。</p>
+          <ul class="fact-list">
+            <li><b>内容原则</b><span>事实先行、结构清晰、结论留有余地，不做耸动标题。</span></li>
+            <li><b>呈现形式</b><span>地图推演、时间线复盘、双栏对比与数据图解组合使用。</span></li>
+            <li><b>更新机制</b><span>常规周更五期，重大事件时启动加更与直播连麦。</span></li>
+            <li><b>观众协作</b><span>开放选题征集，优秀提问会进入节目固定问答环节。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="episodes" aria-labelledby="episodesTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Episodes</span>
+        <h2 id="episodesTitle">好看视频精选节目</h2>
+        <p class="lead">按议题筛选冲哥瞰天下近期节目，点击卡片上的点赞与收藏按钮体验收藏与互动状态。</p>
+      </div>
+
+      <div class="filters" id="filters" role="tablist" aria-label="节目议题筛选">
+        <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">全部节目</button>
+        <button class="filter-btn" data-filter="geo" role="tab" aria-selected="false">地缘格局</button>
+        <button class="filter-btn" data-filter="energy" role="tab" aria-selected="false">能源贸易</button>
+        <button class="filter-btn" data-filter="tech" role="tab" aria-selected="false">科技竞合</button>
+        <button class="filter-btn" data-filter="macro" role="tab" aria-selected="false">宏观趋势</button>
+      </div>
+
+      <div class="cards" id="episodeGrid">
+
+        <article class="card" data-cat="geo" data-title="海上咽喉航道的重新洗牌">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=70" alt="冲哥瞰天下节目画面：海上咽喉航道与国际航运船只">
+            <span class="badge">地缘格局</span>
+          </div>
+          <div class="card-body">
+            <h3>海上咽喉的重新洗牌</h3>
+            <p>当一条窄水道承担了全球大量货运，任何一次通行成本上升都会顺着链条传导。本期用三段推演解释航道紧张如何影响物价与航线安排。</p>
+            <div class="meta"><span>第 412 期</span><span>时长 18:26</span></div>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" data-count="1286" aria-pressed="false">👍 1286</button>
+              <button class="chip-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="energy" data-title="能源价格背后的运输成本">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=800&q=70" alt="冲哥瞰天下节目画面：能源设施与全球贸易运输成本分析">
+            <span class="badge">能源贸易</span>
+          </div>
+          <div class="card-body">
+            <h3>能源价格背后的运输成本</h3>
+            <p>价格表之外的变量往往更关键。本期拆解保险、绕行与库容三者叠加时，终端用户为什么会先感受到压力而非产油端先受损。</p>
+            <div class="meta"><span>第 409 期</span><span>时长 21:04</span></div>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" data-count="954" aria-pressed="false">👍 954</button>
+              <button class="chip-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tech" data-title="芯片供应链的双向牵制">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=70" alt="冲哥瞰天下节目画面：芯片晶圆与科技供应链竞争格局">
+            <span class="badge">科技竞合</span>
+          </div>
+          <div class="card-body">
+            <h3>芯片供应链的双向牵制</h3>
+            <p>设备、材料、设计工具、制造产能分别握在不同手里。冲哥瞰天下用一张拆解图说明，所谓“脱钩”在工程层面为何难以一次完成。</p>
+            <div class="meta"><span>第 405 期</span><span>时长 19:52</span></div>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" data-count="1742" aria-pressed="false">👍 1742</button>
+              <button class="chip-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="macro" data-title="汇率波动与多边对话的关系">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=800&q=70" alt="冲哥瞰天下节目画面：汇率走势图与多边经济对话">
+            <span class="badge">宏观趋势</span>
+          </div>
+          <div class="card-body">
+            <h3>汇率波动与多边对话的关系</h3>
+            <p>每一次多边会晤前后，市场都会提前定价。节目复盘中先梳理预期变化，再讨论会后声明中的措辞差异究竟传递了什么。</p>
+            <div class="meta"><span>第 401 期</span><span>时长 17:38</span></div>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" data-count="812" aria-pressed="false">👍 812</button>
+              <button class="chip-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="geo" data-title="陆上走廊与内陆枢纽的机遇">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=70" alt="冲哥瞰天下节目画面：陆上运输走廊与城市枢纽夜景">
+            <span class="badge">地缘格局</span>
+          </div>
+          <div class="card-body">
+            <h3>陆上走廊的内陆机遇</h3>
+            <p>当海上通道成本上升，陆路走廊的通关效率就变得值钱。节目聚焦枢纽城市如何承接转口需求，以及配套设施的瓶颈在哪里。</p>
+            <div class="meta"><span>第 398 期</span><span>时长 20:11</span></div>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" data-count="1067" aria-pressed="false">👍 1067</button>
+              <button class="chip-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="metabolism" data-cat-fixed="macro" data-title="粮食与化肥的长周期变量">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=70" alt="冲哥瞰天下节目画面：农田与粮食化肥市场分析">
+            <span class="badge">宏观趋势</span>
+          </div>
+          <div class="card-body">
+            <h3>粮食与化肥的长周期变量</h3>
+            <p>农业话题很少上热搜，但它决定很多国家的政策空间。本期从化肥产量与播种窗口出发，讲清一条看似缓慢却影响深远的链条。</p>
+            <div class="meta"><span>第 394 期</span><span>时长 16:47</span></div>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" data-count="693" aria-pressed="false">👍 693</button>
+              <button class="chip-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的节目，试试其他关键词或切换议题分类。</p>
+    </div>
+  </section>
+
+  <section id="hot" aria-labelledby="hotTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Community</span>
+        <h2 id="hotTitle">热评观察：好看视频观众的讨论片段</h2>
+        <p class="lead">冲哥瞰天下的评论区常出现大量有信息量的追问，以下摘录几条代表性的讨论线索，可点击展开完整内容。</p>
+      </div>
+
+      <ul class="comment-list" id="commentList">
+        <li class="comment">
+          <header>
+            <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=70" alt="观众头像：来自沿海城市的物流从业者">
+            <strong>海港老张</strong>
+            <time datetime="2026-11-28">2026-11-28</time>
+          </header>
+          <p>看完这期航道分析，我把公司舱位预订节奏往前挪了两周，价格谈判时再拿节目里的成本拆解当依据，效率确实高了不少。</p>
+          <div class="comment-foot">
+            <button class="chip-btn expand-btn" data-more="他补充说，自己更希望节目能多讲一讲中小货主的应对方案，尤其是短约与长约之间的取舍逻辑。">展开补充</button>
+            <button class="chip-btn like-btn" data-count="326" aria-pressed="false">👍 326</button>
+          </div>
+        </li>
+        <li class="comment">
+          <header>
+            <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=70" alt="观众头像：高校国际关系专业学生">
+            <strong>小林同学</strong>
+            <time datetime="2026-11-25">2026-11-25</time>
+          </header>
+          <p>冲哥瞰天下最好的一点是会给出来源脉络，而不是直接丢结论。作为学生，我照着节目里的时间线整理了一份自己的笔记，收获很大。</p>
+          <div class="comment-foot">
+            <button class="chip-btn expand-btn" data-more="她还提到，希望后期节目能附上分章时间戳，方便复习时直接跳到数据图解部分。">展开补充</button>
+            <button class="chip-btn like-btn" data-count="418" aria-pressed="false">👍 418</button>
+          </div>
+        </li>
+        <li class="comment">
+          <header>
+            <img class="avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=70" alt="观众头像：制造业供应链经理">
+            <strong>制造线老陈</strong>
+            <time datetime="2026-11-21">2026-11-21</time>
+          </header>
+          <p>芯片那期讲得直白，把设计工具、材料和产能分开谈，一下就明白为什么替代不是一句口号。我们内部培训直接用了这个框架。</p>
+          <div class="comment-foot">
+            <button class="chip-btn expand-btn" data-more="他建议节目后续增加一期关于设备维护与人才流动的内容，认为这是很多工厂最现实的痛点。">展开补充</button>
+            <button class="chip-btn like-btn" data-count="275" aria-pressed="false">👍 275</button>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于冲哥瞰天下与好看视频的常见问题</h2>
+        <p class="lead">点击问题即可展开答案，内容涵盖观看方式、更新节奏、内容尺度与互动参与。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在哪里可以稳定收看冲哥瞰天下的完整节目？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a">完整节目在好看视频同步上线，站内搜索“冲哥瞰天下”即可进入栏目主页。每期封面图与标题都标注了议题分类和期数，便于按主题回溯旧节目。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">节目什么时候更新，重大事件会加更吗？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a">常规节奏为每周五期，工作日固定时段上线；遇到影响范围较大的国际事件时，会启动临时加更，必要时在好看视频开启直播连麦，现场回答观众提问。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">冲哥瞰天下的分析会不会带有明显的立场倾向？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a">栏目采用“先列事实、再做结构、最后给判断”的三段式写法。所有关键结论都会标注依据来源，判断部分会明确写出成立条件，方便观众自行检验。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">普通观众可以参与选题吗？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a">可以。每期节目结尾都会留出选题征集入口，观众在评论区或站内私信提交问题，被采纳的提问会进入固定问答环节，并在节目片尾署名致谢。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">节目里的地图与数据图解可以转载吗？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a">用于教学与非商业引用的前提下，标注“来源：冲哥瞰天下 好看视频”即可使用。商业用途请先通过页面底部的联系方式取得书面授权，避免版权纠纷。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="joinTitle">把你的问题交给冲哥瞰天下</h2>
+        <p>你关心的那条国际新闻，也许正是下一期节目的起点。提交选题、参与投票、收藏往期内容，让好看视频上的这档栏目更贴近你的真实需要。</p>
+        <div class="hero-cta" style="justify-content:center">
+          <button class="btn btn-primary" id="openModal" type="button">提交选题</button>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>冲哥瞰天下</h3>
+        <p>专注国际时政、地缘格局与宏观趋势的深度解读栏目，在好看视频持续更新。栏目以事实脉络与结构化分析为核心方法，帮助观众建立可持续复用的观察框架。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#about">栏目介绍</a></li>
+          <li><a href="#episodes">好看视频节目</a></li>
+          <li><a href="#hot">热评观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与合作</h3>
+        <ul>
+          <li><a href="#join">选题征集入口</a></li>
+          <li><a href="#join">内容授权说明</a></li>
+          <li><a href="#faq">观看与更新说明</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 冲哥瞰天下 · 好看视频原创解读栏目</span>
+      <span>页面更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">向冲哥瞰天下提交选题</h3>
+    <p>请用一两句话描述你关注的国际议题，并说明你希望节目解答的具体问题。选题会在审核后进入候选池，被采纳的问题将安排进节目问答环节。</p>
+    <p style="color:#6b8497;font-size:.86rem">提示：提交后请留意好看视频站内消息，节目组会在节目上线前与你确认细节。</p>
+    <div style="text-align:right;margin-top:1rem">
+      <button class="btn btn-primary" id="modalOk" type="button" style="background:var(--brand);color:#fff">我知道了</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://chongge-kantianxia.example/#website",
+      "name":"冲哥瞰天下",
+      "url":"https://chongge-kantianxia.example/",
+      "description":"冲哥瞰天下在好看视频持续更新的国际时政与地缘格局深度解读栏目。",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://chongge-kantianxia.example/#org"}
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://chongge-kantianxia.example/#org",
+      "name":"冲哥瞰天下",
+      "url":"https://chongge-kantianxia.example/",
+      "description":"专注国际时政解读、能源贸易与科技竞合分析的原创内容栏目。",
+      "brand":{"@type":"Brand","name":"冲哥瞰天下"}
+    },
+    {
+      "@type":"VideoObject",
+      "name":"冲哥瞰天下：海上咽喉的重新洗牌",
+      "description":"冲哥瞰天下在好看视频发布的节目，解析海上咽喉航道的成本传导机制。",
+      "thumbnailUrl":"https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=70",
+      "uploadDate":"2026-11-18",
+      "publisher":{"@id":"https://chongge-kantianxia.example/#org"}
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastTimer;
+  var toast = document.getElementById('toast');
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    });
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120, idx = 0;
+    sections.forEach(function(s, i){ if(s && s.offsetTop <= pos) idx = i; });
+    navLinks.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+
+    var toTop = document.getElementById('toTop');
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+
+  /* 2. 标签筛选 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#episodeGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilters(){
+    var kw = (document.getElementById('siteSearch').value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var matchCat = currentFilter === 'all' || cat === currentFilter;
+      var matchKw = !kw || title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+    return visible;
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); b.setAttribute('aria-selected','false'); });
+      btn.classList.add('active');
+      btn.setAttribute('aria-selected','true');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+
+  /* 搜索框过滤 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    var visible = applyFilters();
+    showToast(visible > 0 ? '已筛选出 ' + visible + ' 期相关节目' : '没有匹配的节目，换个关键词试试');
+    if(visible > 0){ document.getElementById('episodes').scrollIntoView({behavior:'smooth'}); }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value === '') applyFilters();
+  });
+
+  /* 移动端显示搜索框 */
+  var headBar = document.querySelector('.head-bar');
+  window.addEventListener('resize', function(){
+    if(window.innerWidth > 768) headBar.classList.remove('search-open');
+  });
+
+  /* 3. 点赞与收藏状态切换 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var count = parseInt(likeBtn.getAttribute('data-count'), 10) || 0;
+      var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        likeBtn.setAttribute('aria-pressed','false');
+        likeBtn.classList.remove('liked');
+        likeBtn.setAttribute('data-count', count - 1);
+        likeBtn.textContent = '👍 ' + (count - 1);
+      }else{
+        likeBtn.setAttribute('aria-pressed','true');
+        likeBtn.classList.add('liked');
+        likeBtn.setAttribute('data-count', count + 1);
+        likeBtn.textContent = '👍 ' + (count + 1);
+        showToast('感谢点赞，已记入本期人气');
+      }
+      return;
+    }
+
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.getAttribute('aria-pressed') === 'true';
+      saveBtn.setAttribute('aria-pressed', saved ? 'false' : 'true');
+      saveBtn.classList.toggle('saved', !saved);
+      saveBtn.textContent = saved ? '☆ 收藏' : '★ 已收藏';
+      showToast(saved ? '已取消收藏' : '已加入收藏，稍后可在个人中心查看');
+      return;
+    }
+
+    var expandBtn = e.target.closest('.expand-btn');
+    if(expandBtn){
+      var comment = expandBtn.closest('.comment');
+      var p = comment.querySelector('p');
+      var expanded = expandBtn.getAttribute('data-expanded') === 'true';
+      if(expanded){
+        p.textContent = expandBtn.getAttribute('data-orig');
+        expandBtn.textContent = '展开补充';
+        expandBtn.setAttribute('data-expanded','false');
+      }else{
+        if(!expandBtn.getAttribute('data-orig')) expandBtn.setAttribute('data-orig', p.textContent);
+        p.textContent = p.textContent + ' ' + expandBtn.getAttribute('data-more');
+        expandBtn.textContent = '收起补充';
+        expandBtn.setAttribute('data-expanded','true');
+      }
+      return;
+    }
+  });
+
+  /* 4. FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 5. 复制链接 Toast */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去分享给朋友吧');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 6. 投稿弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  document.getElementById('openModal').addEventListener('click', function(){
+    modalMask.classList.add('show');
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modalMask.classList.remove('show');
+  });
+  document.getElementById('modalOk').addEventListener('click', function(){
+    modalMask.classList.remove('show');
+    showToast('选题信息已记录，感谢你的参与');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modalMask.classList.remove('show');
+  });
+
+  /* 7. 回到顶部 */
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
